@@ -1,0 +1,115 @@
+$primary: #032541;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.navbar {
+  background-color: $primary !important;
+
+  & .nav-link {
+    color: #FFF !important;
+  }
+
+  button {
+    background-color: #FFF;
+  }
+}
+
+.header-logo {
+  width: 150px;
+}
+
+.card-link {
+  text-decoration: none;
+
+  .card {
+    box-sizing: border-box;
+    img {
+      border-radius: 5px 5px 0 0 !important;
+      object-fit: cover;
+    }
+    .title {
+      color: #032541;
+      font-weight: 700;
+    }
+  }
+} 
+
+.banner-film, .banner-serie {
+  width: 100%;
+  min-height: 100vh;
+  font-weight: bold;
+}
+
+.overview {
+  background-color: #032541A1;
+  border-radius: 10px;
+  padding: 20px;
+}
+
+.footer {
+  width: 100%;
+  background-color: $primary;
+  color: #FFF;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.movie-detail-img {
+  border-radius: 10px;
+}
+
+.card-companies {
+  width: 200px;
+  height: 150px;
+  background-color: #FFF;
+  color: $primary;
+  padding: 10px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 0 10px #032541A1;
+}
+
+.carousel-control-prev,
+.carousel-control-next {
+    
+    .carousel-control-prev-icon, .carousel-control-next-icon {
+      width: 30px !important;
+      height: 30px !important;
+      background-color: #032541 !important;
+      border-radius: 50px;
+    }
+}
+
+.card-creator {
+  width: 120px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #032541;
+  border-radius: 8px;
+
+  img {
+    width: 120px !important;
+    border-radius: 8px 8px 0 0;
+  }
+
+  span {
+    font-size: 14px;
+    padding: 5px 0;
+  }
+}
